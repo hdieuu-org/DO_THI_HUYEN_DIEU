@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#dff3ff">
+<title>Portfolio | Đỗ Thị Huyền Diệu</title>
+<style>
+:root{--blue:#a9dcf7;--blue2:#dff3ff;--pink:#ffdce9;--ink:#35516a;--white:#fff;--shadow:0 12px 32px #8bbbd333}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:linear-gradient(135deg,#f5fbff,#fff4f8);line-height:1.65}
+nav{position:sticky;top:0;z-index:10;background:#ffffffd9;backdrop-filter:blur(12px);display:flex;justify-content:center;gap:22px;padding:13px 10px;flex-wrap:wrap;border-bottom:1px solid #e7f3fb}
+nav a{color:#527b9b;text-decoration:none;font-weight:700;font-size:.93rem}
+nav a:hover{color:#e58bab}
+.wrap{width:min(1050px,92%);margin:auto}
+.hero{min-height:88vh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px;padding:55px 0}
+.tag{display:inline-block;background:var(--pink);padding:7px 15px;border-radius:30px;font-size:.9rem;font-weight:700}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.08;margin:18px 0;color:#477da5}
+h1 span{color:#e58bab}
+.lead{font-size:1.12rem;max-width:600px}
+.btn{display:inline-block;margin:12px 8px 0 0;padding:11px 19px;border-radius:25px;background:#8bc9ed;color:#173f5c;text-decoration:none;font-weight:750;box-shadow:var(--shadow)}
+.btn.alt{background:#ffdce9}
+.photo{background:white;padding:13px;border-radius:32px;box-shadow:var(--shadow);transform:rotate(2deg)}
+.photo img{width:100%;height:350px;object-fit:cover;border-radius:23px;background:#eaf7ff}
+.photo small{display:block;text-align:center;padding:9px 0 0;color:#7995aa}
+section{padding:65px 0}
+.heading{text-align:center;margin-bottom:30px}
+.heading h2{font-size:2rem;color:#477da5;margin:0}
+.heading p{margin:5px 0;color:#829bad}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:#ffffffd9;border:1px solid #e8f3fa;border-radius:24px;padding:23px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 8px;color:#558bb1}
+.icon{font-size:1.6rem}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.chip{background:#e6f5ff;padding:6px 12px;border-radius:20px;font-size:.9rem}
+.pink{background:#fff0f5}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery img{width:100%;height:190px;object-fit:cover;border-radius:19px;background:#eaf7ff;box-shadow:var(--shadow)}
+.timeline{border-left:3px solid #a9dcf7;padding-left:22px}
+.timeline .card{margin:14px 0;position:relative}
+.timeline .card:before{content:"";position:absolute;left:-31px;top:25px;width:14px;height:14px;background:#eea9c5;border:3px solid white;border-radius:50%}
+footer{text-align:center;padding:35px 15px;background:#e8f6ff;margin-top:30px}
+.music{position:fixed;right:16px;bottom:16px;z-index:20;border:0;border-radius:30px;padding:12px 17px;background:#ffdce9;color:#75445a;font-weight:750;box-shadow:var(--shadow);cursor:pointer}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.show{opacity:1;transform:none}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding:42px 0;min-height:auto}.photo{max-width:430px;margin:10px auto}.photo img{height:290px}.grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:150px}nav{gap:12px}nav a{font-size:.83rem}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#home">Trang chủ</a><a href="#about">Giới thiệu</a><a href="#skills">Sở trường</a><a href="#journey">Hành trình</a><a href="#gallery">Kỷ niệm</a><a href="#video">Video</a><a href="#future">Tương lai</a>
+</nav>
+<main>
+<div class="wrap hero" id="home">
+<div>
+<span class="tag">🌷 PORTFOLIO HỌC SINH LỚP 12</span>
+<h1>Xin chào!<br>Mình là <span>Huyền Diệu</span></h1>
+<p class="lead">Chào mừng bạn đến với góc nhỏ lưu giữ những điều đáng nhớ trong hành trình học tập và trưởng thành của mình.</p>
+<p><strong>ĐỖ THỊ HUYỀN DIỆU · 12C1</strong></p>
+<a class="btn" href="#about">Khám phá thêm ✨</a><a class="btn alt" href="#gallery">Xem kỷ niệm 📸</a>
+</div>
+<div class="photo">
+<!-- Ảnh cá nhân: đặt file 1000038080.jpg cùng thư mục với index.html -->
+<img src="1000038080.jpg" alt="Ảnh cá nhân của Huyền Diệu">
+<small>♡ Một bức ảnh mang dấu ấn của mình ♡</small>
+</div>
+</div>
+
+<section id="about"><div class="wrap reveal">
+<div class="heading"><h2>🌸 Một chút về mình</h2><p>Những điều làm nên Huyền Diệu</p></div>
+<div class="grid">
+<div class="card"><div class="icon">💗</div><h3>Mục tiêu dự án</h3><p>Lưu giữ kỷ niệm năm cuối cấp và thực hành những kỹ năng thiết kế website đã học trong môn Tin học 12. Đây cũng là nơi mình có thể nhìn lại quá trình trưởng thành của bản thân.</p></div>
+<div class="card pink"><div class="icon">🔬</div><h3>Môn học yêu thích</h3><p>Mình yêu thích Vật lí và Hóa học vì luôn tò mò trước những hiện tượng tự nhiên. Có những thí nghiệm và phản ứng diễn ra rất đẹp mắt, khiến mình muốn tìm hiểu xem điều gì đang xảy ra.</p></div>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap reveal">
+<div class="heading"><h2>⭐ Sở trường & điều đang cải thiện</h2><p>Mỗi điểm mạnh là một lợi thế, mỗi điểm yếu là một cơ hội tiến bộ.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">🎨</div><h3>Điểm mạnh</h3><p>Mình thích chụp ảnh, thiết kế bằng Canva và có khả năng phối hợp với các bạn khi làm việc nhóm.</p><div class="chips"><span class="chip">Chụp ảnh</span><span class="chip">Canva</span><span class="chip">Làm việc nhóm</span></div></div>
+<div class="card pink"><div class="icon">🌱</div><h3>Điều đang rèn luyện</h3><p>Đôi lúc mình còn dễ nóng giận và chưa thật sự tự tin khi thuyết trình. Mình đang tập bình tĩnh hơn, chuẩn bị kỹ và mạnh dạn chia sẻ ý kiến.</p><div class="chips"><span class="chip">Kiểm soát cảm xúc</span><span class="chip">Tự tin</span><span class="chip">Thuyết trình</span></div></div>
+</div>
+</div></section>
+
+<section id="journey"><div class="wrap reveal">
+<div class="heading"><h2>📚 Hành trình học tập</h2><p>Một vài dấu mốc mình trân trọng</p></div>
+<div class="timeline">
+<div class="card"><h3>🏅 Lớp 10</h3><p>Đạt danh hiệu Học sinh Giỏi – một khởi đầu đáng nhớ ở bậc THPT.</p></div>
+<div class="card"><h3>🏅 Lớp 11</h3><p>Tiếp tục đạt danh hiệu Học sinh Giỏi và tích lũy thêm nhiều trải nghiệm học tập.</p></div>
+<div class="card"><h3>💻 Các dự án thực hành</h3><p>Hoàn thành tốt các dự án thực hành trên lớp, từng bước rèn luyện khả năng sáng tạo và ứng dụng công nghệ.</p></div>
+</div>
+</div></section>
+
+<section id="gallery"><div class="wrap reveal">
+<div class="heading"><h2>📷 Album thanh xuân</h2><p>Những khoảnh khắc đáng nhớ bên bạn bè và mái trường.</p></div>
+<div class="gallery">
+<img src="1000038080.jpg" alt="Khoảnh khắc bên những khóm hoa">
+<img src="ky-niem-1.jpg" alt="Kỷ niệm vui cùng bạn bè trong lớp">
+<img src="ky-niem-2.jpg" alt="Khoảnh khắc vui nhộn cùng bạn">
+<img src="ky-niem-3.jpg" alt="Buổi tụ họp và ăn uống cùng bạn bè">
+<img src="ky-niem-4.jpg" alt="Buổi gặp gỡ bạn bè sau giờ học">
+<img src="ky-niem-5.jpg" alt="Kỷ niệm nhận phù hiệu lớp 12C1">
+</div>
+</div></section>
+
+<section id="video"><div class="wrap reveal">
+<div class="heading"><h2>🎬 Video kỷ niệm</h2><p>Một đoạn phim nhỏ lưu giữ những khoảnh khắc đáng yêu.</p></div>
+<div class="card" style="padding:14px">
+<video controls playsinline preload="metadata" style="display:block;width:100%;max-height:560px;border-radius:18px;background:#eaf7ff">
+<source src="video-ky-niem.mp4" type="video/mp4">
+Trình duyệt của bạn chưa hỗ trợ phát video.
+</video>
+</div>
+</div></section>
+
+<section id="future"><div class="wrap reveal">
+<div class="card" style="text-align:center;padding:35px;background:linear-gradient(120deg,#e5f5ff,#fff0f6)">
+<div class="icon">🚢</div><h2 style="color:#477da5">Ước mơ phía trước</h2>
+<p>Mình mong muốn theo đuổi lĩnh vực <strong>Khoa học hàng hải – Logistics</strong>. Mình hy vọng sẽ được khám phá thế giới rộng lớn, học hỏi kiến thức mới và từng bước xây dựng con đường tương lai của riêng mình.</p>
+<p>“Cứ đi rồi sẽ đến, cứ học hỏi rồi sẽ trưởng thành.”</p>
+</div>
+</div></section>
+</main>
+<footer><strong>Đỗ Thị Huyền Diệu · 12C1</strong><br>Made with ♡ and a little pastel magic<br><small>Portfolio học tập – 2026</small></footer>
+
+<!-- NHẠC NỀN: thay nhac-cua-ban.mp3 bằng link/tên file nhạc của bạn -->
+<audio id="bgMusic" loop>
+  <source src="nhac-cua-ban.mp3" type="audio/mpeg">
+</audio>
+<button class="music" id="musicBtn" type="button">🎵 Bật nhạc</button>
+<script>
+const music=document.getElementById('bgMusic');
+const musicBtn=document.getElementById('musicBtn');
+musicBtn.addEventListener('click',async()=>{
+  if(music.paused){
+    try{await music.play();musicBtn.textContent='🔇 Tắt nhạc';}
+    catch(e){musicBtn.textContent='⚠️ Chưa có file nhạc';}
+  }else{music.pause();musicBtn.textContent='🎵 Bật nhạc';}
+});
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target);}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
